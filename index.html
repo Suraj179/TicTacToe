@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TicTackTO</title>
+    <link rel="icon" type="images/x-icon" href="images/tictactoe.ico">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Tic Tac Toe</h1>
+    </header>
+
+    <div class="overlay">
+        <form>
+            <h2>Welcome to the Game</h2>
+            <label>Name: <input id="name" type="text"></label>
+
+            <label>Symbol:
+                <select id="symbol">
+                    <!-- i will add value and text content via JS inside init function -->
+                    <option></option>
+                    <option></option>
+                </select>
+            </label>
+
+
+            <button>Start</button>
+            <p id="author">----------Devloped by Suraj----------</p>
+
+        </form>
+
+        
+    </div>
+
+    <main>
+
+        <div id="you" class="playerCard">
+            <div class="container">
+                <div class="profile">
+                    <img src="images/karma.png" alt="Human" width="150px">
+                    <h2>Human</h2>
+                </div>
+                <div id="humanLogo" class="logo"></div>
+            </div>
+
+
+            <div class="scoreBoard">
+                <h2>Score: </h2>
+                <p>-</p>
+            </div>
+        </div>
+
+        <table>
+            <tr>
+                <td id="00"></td>
+                <td id="01"></td>
+                <td id="02"></td>
+            </tr>
+            <tr>
+                <td id="10"></td>
+                <td id="11"></td>
+                <td id="12"></td>
+            </tr>
+            <tr>
+                <td id="20"></td>
+                <td id="21"></td>
+                <td id="22"></td>
+            </tr>
+        </table>
+
+        <div id="bot" class="playerCard">
+            <div class="container">
+                <div id="botLogo" class="logo"></div>
+                <div class="profile">
+                    <img src="images/sonam.png" alt="Bot" width="150px">
+                    <h2>Bot</h2>
+                </div>
+            </div>
+
+            <div class="scoreBoard">
+                <h2>Score: </h2>
+                <p>-</p>
+            </div>
+
+            <div class="scoreBoard">
+                <select id="level">
+                    <!-- i will give values to this option via js inside initGame() -->
+                    <option>Noovice</option>
+                    <option>Intermediate</option>
+                    <option>Expert</option>
+                </select>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <button id="restart">restart</button>
+    </footer>
+
+
+</body>
+
+</html>
